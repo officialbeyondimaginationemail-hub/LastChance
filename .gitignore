@@ -1,0 +1,11 @@
+# Godot import cache
+.godot/
+# Temporary test override (tests/shot.sh)
+override.cfg
+# Local AI: too large for GitHub (see README "Local AI (optional)")
+models/*.gguf
+addons/nobodywho/
+_downloads/
+# OS junk
+Thumbs.db
+.DS_Store
